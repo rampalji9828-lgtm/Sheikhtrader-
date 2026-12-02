@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheikh Trader | Account Handling</title>
+<meta name="description" content="Professional Trading Analysis & Market Insights. Join Sheikh Trader on Telegram.">
+<meta property="og:title" content="Sheikh Trader | Account Handling">
+<meta property="og:description" content="Professional Trading Analysis & Market Insights.">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#070b14; color:#fff; font-family:Arial, sans-serif; text-align:center; }
+.top-buttons { display:flex; justify-content:center; gap:10px; background:#101a2b; padding:15px 10px; }
+.btn { background:#087bff; color:#fff; font-weight:bold; text-decoration:none; border-radius:8px; padding:12px 14px; font-size:12px; display:inline-block; }
+.container { max-width:480px; margin:0 auto; padding:25px 20px; }
+h1 { font-size:25px; margin:15px 0 25px; }
+.photo { width:145px; height:145px; border-radius:50%; border:4px solid #1685ff; object-fit:cover; object-position:center; display:block; margin:0 auto 15px; box-shadow:0 0 25px #087bff60; }
+h2 { font-size:27px; color:#1685ff; margin-bottom:15px; }
+.join { padding:13px 28px; font-size:15px; border-radius:9px; margin-bottom:22px; box-shadow:0 5px 20px #087bff40; }
+.sub { font-size:14px; color:#aab5c8; margin-bottom:25px; }
+.card { background:#111c30; border:1px solid #1e385b; border-radius:15px; padding:23px 18px; text-align:left; }
+.card h3 { text-align:center; color:#1685ff; font-size:22px; margin-bottom:22px; }
+.card p { font-size:14px; margin:19px 0; line-height:1.4; }
+.full { display:block; margin-top:25px; padding:17px; border-radius:10px; font-size:16px; }
+.note { font-size:12px; color:#9ba9bd; line-height:1.6; margin-top:18px; }
+footer { padding:25px 15px; font-size:12px; color:#78869b; }
+</style>
+</head>
+<body>
+
+<div class="top-buttons">
+    <a href="https://t.me/+AoJj9Bnx__IxNjRl" target="_blank" class="btn">✈ TELEGRAM JOIN</a>
+    <a href="https://t.me/+AoJj9Bnx__IxNjRl" target="_blank" class="btn">🚀 JOIN CHANNEL</a>
+</div>
+
+<div class="container">
+
+    <h1>ACCOUNT HANDLING WORK</h1>
+
+    <!-- Agar photo alag se lagani ho to src me photo ka path/URL daal sakte hain -->
+    <img class="photo" src="photo.jpg" alt="Sheikh Trader">
+
+    <h2>SHEIKH TRADER</h2>
+
+    <a href="https://t.me/+AoJj9Bnx__IxNjRl" target="_blank" class="btn join">🚀 JOIN TELEGRAM</a>
+
+    <p class="sub">Professional Trading Analysis &amp; Market Insights</p>
+
+    <div class="card">
+        <h3>🚀 TRADE SMART.</h3>
+        <p>🎯 NIFTY &amp; BANK NIFTY Setups</p>
+        <p>⚡ Intraday &amp; Options Trading Ideas</p>
+        <p>📈 Technical &amp; Price Action Analysis</p>
+        <p>🔥 Entry • Target • Stop-Loss Levels</p>
+        <p>🧠 Trading Psychology &amp; Risk Management</p>
+    </div>
+
+    <a href="https://t.me/+AoJj9Bnx__IxNjRl" target="_blank" class="btn full">🚀 JOIN TELEGRAM CHANNEL NOW</a>
+
+    <p class="note">
+        Join our Telegram channel for trading updates and market analysis.
+        <br><br>
+        Trading involves market risk. No profit is guaranteed.
+    </p>
+
+</div>
+
+<footer>
+    © 2026 SHEIKH TRADER
+    <br>
+    ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
